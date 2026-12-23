@@ -184,30 +184,30 @@ When creating your new Kora website, you have two basic options for how your URL
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_23_annotated.png" title="">
 
 
-1. Open a new browser tab and navigate to [https://github.com/matrix-msu/kora/releases](https://github.com/matrix-msu/kora/releases). Click the dropdown menu for "Assets" of most recent release. Right-click on the "Source Code (zip)" file link and copy this file's URL.
+1. Open a new browser tab and navigate to [https://github.com/matrix-msu/kora](https://github.com/matrix-msu/kora). Click the green "Code" button. Right-click on "Download ZIP" and copy this file's URL. The screenshots below show an older version, so the file name in them is different.
 
 1. Return to the Reclaim Cloud environment tab. Type `wget` then a space, then paste the file URL you just copied. This is an example of what your command will look like after pasting:
 
-        wget https://github.com/matrix-msu/kora/archive/3.0.0.zip
+        wget https://github.com/matrix-msu/kora/archive/refs/heads/master.zip
 
 1. Hit "Enter" and let the command run. During the file transfer process, your terminal will look similar to this:
 
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_24_annotated.png" title="">
 
-    The file will be named the last part of the URL where you fetched it from. In this example, the name is `3.0.0.zip`. If needed, you can run the command `ls` to view a list of the directory's contents. The newly-added zip file should be listed.
+    The file will be named the last part of the URL where you fetched it from. In this example, the name is `master.zip`. If needed, you can run the command `ls` to view a list of the directory's contents. The newly-added zip file should be listed.
 
 1. Run the following command to unzip this file into this directory. Make sure to change the filename in the command to match the one that is listed.
 
-        unzip 3.0.0.zip
+        unzip master.zip
 
-    The system will create a new directory with the contents of this zip in a directory "kora-[zip-file-name]". In this example, the directory is named "kora-3.0.0"; if needed, you can again use `ls` to confirm the directory's name. You can also see the name of the directory at the beginning of each line that displays after running the `unzip` command:
+    The system will create a new directory with the contents of this zip in a directory "kora-[zip-file-name]". In this example, the directory is named "kora-master"; if needed, you can again use `ls` to confirm the directory's name. You can also see the name of the directory at the beginning of each line that displays after running the `unzip` command:
 
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_25_annotated.png" title="">
 
 
 1. Use the move command to rename the directory as "kora". Be sure to use the exact directory name that displayed. An example of this command is:
 
-        mv kora-3.0.0 kora
+        mv kora-master kora
 
     For the `mv` command, the first part is the name of the current directory/file, and the second part is the desired name to change it to. If you wish, run `ls` once again to confirm the name change
 
