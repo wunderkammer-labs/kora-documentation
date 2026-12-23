@@ -1,0 +1,18 @@
+# How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
+title: Kora user documentation
+description: Learn to use Kora, a digital repository for cultural heritage collections. Covers projects,
+  forms, records, user accounts and installation settings, with screenshots throughout.
+topics:
+  - collections
+tools:
+  - Kora
+attribution: Digital Heritage Innovation Lab
+license:
+  name: Used with permission
+adapter: mkdocs
+mkdocs: mkdocs.yml
+pages:
+  - path: docs/index.md
+    label: About Kora
+anchors:
+  "#editing-a-project_1": "#editing-a-project-1"
