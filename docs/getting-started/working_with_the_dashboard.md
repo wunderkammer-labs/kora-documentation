@@ -20,7 +20,7 @@ You can enable or disable your dashboard from your [user preferences](../user-ac
 
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/working_with_the_dashboard_3_annotated.png" title="Use Dashboard?">
 
-5. When you have finished making changes to your Kora user preferences, click the **Update Preferences** blue button at the bottom of the page to save the changes.
+5. When you have finished making changes to your Kora user preferences, click the green **Update Preferences** button at the bottom of the page to save the changes.
 
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/working_with_the_dashboard_4_annotated.png" title="Update Preferences">
 
@@ -65,7 +65,7 @@ Blocks are shortcuts you can add to your dashboard sections. These can be shortc
 
 ### Adding Blocks to your Dashboard
 
-1. Navigate to your dashboard and select **Add New Block**
+1. Navigate to your dashboard and select **Add a New Block**
 
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/working_with_the_dashboard_5_annotated.png" title="Add a New Block">
 
@@ -137,11 +137,14 @@ Blocks are shortcuts you can add to your dashboard sections. These can be shortc
 
 #### Adding a Quote to Dashboard Block
 
+!!! warning "Quote blocks can break the dashboard"
+    In the version of Kora tested in December 2026, the dashboard stopped loading after a Quote block was added, and showed "Whoops, something went wrong." It loaded again only once the block was deleted from the database. Try this on a test installation first, or leave Quote blocks out.
+
 1. Select *Quote* from the **Dashboard Block type** drop-down menu.
 
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/working_with_the_dashboard_18_annotated.png" title="Choose Quote Block Type">
 
-2. Once you've selected the record for your block, you have the option to choose what section of your dashboard that you want the block to appear in.
+2. Once you've selected **Quote**, you have the option to choose what section of your dashboard that you want the block to appear in.
 
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/working_with_the_dashboard_19_annotated.png" title="Choose Section">
 
@@ -151,7 +154,7 @@ Blocks are shortcuts you can add to your dashboard sections. These can be shortc
 
 ##### Auto-Generated Quote Blocks
 
-The quotes used for this option are generated from a fixed list in a function contained in the underlying Laravel PHP framework Kora is build upon. There are 13 total quotes that are randomly selected to appear in the quote block on the dashboard.
+The quotes used for this option are generated from a fixed list in a function contained in the underlying Laravel PHP framework Kora is built upon. There are 13 total quotes that are randomly selected to appear in the quote block on the dashboard.
 
 * "When there is no desire, all things are at peace." – Laozi
 * "Simplicity is the ultimate sophistication." – Leonardo da Vinci
@@ -181,7 +184,7 @@ The quotes used for this option are generated from a fixed list in a function co
 
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/working_with_the_dashboard_8_annotated.png" title="Add New Dashboard Block">
 
-4. Your Twitter block will appear in your chosen section.
+4. Your Twitter block will appear in your chosen section. Twitter is now called X, and it limits which feeds other sites can show. If the feed does not load, the block shows only a link to the Kora account.
 
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/working_with_the_dashboard_22_annotated.png" title="Twitter Block Example">
 
@@ -191,7 +194,7 @@ The quotes used for this option are generated from a fixed list in a function co
 
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/working_with_the_dashboard_23_annotated.png" title="Choose Note Block Type">
 
-2. Enter your *Note Title* (maximum of 30 characters) that want to appear on your dashboard. This is required.
+2. Enter your *Note Title* (maximum of 30 characters) that you want to appear on your dashboard. This is required.
 
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/working_with_the_dashboard_24_annotated.png" title="Note Title">
 
@@ -199,7 +202,7 @@ The quotes used for this option are generated from a fixed list in a function co
 
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/working_with_the_dashboard_25_annotated.png" title="Note Content">
 
-4. Once you've selected the form for your block, you have the option to choose what section of your dashboard that you want the block to appear in.
+4. Once you've entered your note, you have the option to choose what section of your dashboard that you want the block to appear in.
 
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/working_with_the_dashboard_26_annotated.png" title="Choose Section">
 
@@ -249,9 +252,9 @@ You are also able to edit the blocks that you've created in the dashboard. Follo
 
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/working_with_the_dashboard_41_annotated.png" title="Delete Block">
 
-5. When you have finished making your changes, click the **Update Block** button at the bottom of the modal.
+5. When you have finished making your changes, click the **Finish Editing Dashboard** button at the bottom of the page.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/working_with_the_dashboard_39_annotated.png" title="Update Block">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/working_with_the_dashboard_34_annotated.png" title="Finish Editing Dashboard">
 
 ## Editing Quick Access Actions
 
@@ -277,7 +280,7 @@ The quick actions in Kora are the six icons on the bottom of each block in your 
 
     <img style="display:block;margin:auto;max-width:80%" src="../getting-started-img/working_with_the_dashboard_31_annotated.png" title="Top 6 QA Displayed">
 
-6. Click **Update Quick actions** to save your changes.
+6. Click **Update Quick Actions** to save your changes.
 
     <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/working_with_the_dashboard_32_annotated.png" title="Update Quick Actions">
 

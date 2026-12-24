@@ -38,7 +38,7 @@ This section describes additional information that may be useful when creating a
 
 ###Using a Record Preset
 
-[Record presets](../records/using_record_presets.md) use a previously created record to fill in a new record with the same values. This is useful when you have records that will use the same data for multiple fields. If you would like to use a record preset, click the circle for the **Use a Record Preset** option in a *New Record* page. This will provide a new dropdown option to select a record preset. The new record will then have its fields filled in with the same values as the selected record present. You are still able to edit the newly filled in fields after the preset is selected.
+[Record presets](../records/using_record_presets.md) use a previously created record to fill in a new record with the same values. This is useful when you have records that will use the same data for multiple fields. If you would like to use a record preset, click the circle for the **Use a Record Preset** option in a *New Record* page. This will provide a new dropdown option to select a record preset. The new record will then have its fields filled in with the same values as the selected record preset. You are still able to edit the newly filled in fields after the preset is selected.
 
 <img style="display:block;margin:auto;max-width:100%" src="../records-img/creating_a_record_7_annotated.png" title="Record Presets">
 

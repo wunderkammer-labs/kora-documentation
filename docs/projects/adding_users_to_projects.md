@@ -10,11 +10,11 @@ To add additional users to your project, follow these steps:
 
     <img style="display:block;margin:auto;max-width:100%" src="../projects-img/adding_users_to_projects_1_annotated.png" width="100%" title="Dropdown Menu">
 
-2. Click on the **Projects Permissions** menu item.
+2. Click on the **Project Permissions** menu item.
 
     <img style="display:block;margin:auto;max-width:100%" src="../projects-img/adding_users_to_projects_2_annotated.png" width="100%" title="Project Permissions">
 
-3. On the **Projects Permissions** page, you have the ability to add users to the existing *Admin Group* or the *Default Group*.
+3. On the **Project Permissions** page, you have the ability to add users to the existing *Admin Group* or the *Default Group*.
 
     <img style="display:block;margin:auto;max-width:100%" src="../projects-img/adding_users_to_projects_3_annotated.png" width="100%" title="Admin and Default Group">
 
@@ -28,16 +28,18 @@ To add additional users to your project, follow these steps:
 
     <img style="display:block;margin:auto;max-width:100%" src="../projects-img/adding_users_to_projects_5_annotated.png" width="100%" title="Add User(s) to Group Pop-up">
 
-6. When you are finished, click the **Add User(s) to Permisons Group** button.
+6. When you are finished, click the **Add User(s) to Permissions Group** button.
 
     <img style="display:block;margin:auto;max-width:100%" src="../projects-img/adding_users_to_projects_6_annotated.png" width="100%" title="Add User(s) Button">
 
-A pop-up window will appear on the top right of the screen notifying you that your user(s) were successfully added.
+The page will reload, and the user(s) you added will be listed in the group. Some versions of Kora also show a pop-up at the top right of the screen saying that they were successfully added.
+
+<img style="display:block;margin:auto;max-width:100%" src="../projects-img/adding_users_to_projects_9_annotated.png" alt="Project Permissions page after adding a user, with New User boxed in the Admin Group.">
 
 
 ## Removing User from Project
 
-To remove users from a project, navigate to the . **Project Permissions** page (as described above).
+To remove users from a project, navigate to the **Project Permissions** page (as described above).
 
 1. Click on the **X** to the right of the name of the person you wish to remove.
 
@@ -48,5 +50,7 @@ To remove users from a project, navigate to the . **Project Permissions** page (
     <img style="display:block;margin:auto;max-width:100%" src="../projects-img/adding_users_to_projects_8_annotated.png" width="100%" title="Remove user from Group">
 
 A pop-up will appear on the top right corner of your screen notifying you that the user was successfully removed.
+
+<img style="display:block;margin:auto;max-width:100%" src="../projects-img/adding_users_to_projects_10_annotated.png" alt="Project Permissions page, with the message User Successfully Removed from Group boxed.">
 
 The removed Kora user will be notified via email. The email notification will include which project(s) they were removed from and who made the permissions change (name, username, and email).

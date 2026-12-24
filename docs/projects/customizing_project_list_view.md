@@ -13,7 +13,7 @@ When you first navigate to your *Projects* page, you will always see your projec
 
 2. Select either a custom or alphabetical view of your projects.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../projects-img/customizing_project_list_view_1_annotated.png" title="Step 2">
+    <img style="display:block;margin:auto;max-width:100%" src="../projects-img/customizing_project_list_view_1_annotated.png" alt="Projects Page Tab Selection preference, with the Custom and Alphabetical choices boxed.">
 
 Don't confuse this process with the *Single Project Page Tab Selection* section, which changes the default view of forms within your projects.
 
@@ -29,24 +29,24 @@ In your *Projects* page, it is also possible to customize the order in which you
 
 1. Make sure that you are in the **Custom** option on your *Projects* page.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../projects-img/customizing_project_list_view_3_annotated.png"title="Step 3">
+    <img style="display:block;margin:auto;max-width:100%" src="../projects-img/customizing_project_list_view_3_annotated.png" alt="Projects page, with the Custom tab boxed.">
 
 2. You may change the order of projects in your list by selecting the **up arrow** or **down arrow** to the left of each project's name.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../projects-img/customizing_project_list_view_4_annotated.png" title="Step 4">
+    <img style="display:block;margin:auto;max-width:100%" src="../projects-img/customizing_project_list_view_4_annotated.png" alt="List of projects, with the up and down arrows next to a project's name boxed.">
 
 3. Another option for moving projects is to click a project that you want to move and drag it to your desired location.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../projects-img/customizing_project_list_view_5_annotated.png" title="Step 5">
+    <img style="display:block;margin:auto;max-width:100%" src="../projects-img/customizing_project_list_view_5_annotated.png" alt="List of projects with one project being dragged to a new place, and the pointer boxed.">
 
 4. Whenever you open up to your custom view in the *Projects* page, the projects will automatically be shown in the order you have sorted it into.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../projects-img/customizing_project_list_view_6_annotated.png" title="Step 6">
+    <img style="display:block;margin:auto;max-width:100%" src="../projects-img/customizing_project_list_view_6_annotated.png" alt="Projects page in the custom view, with the projects in their new order.">
 
 ## Archived Project List View
 
 Another option is to view your [projects that have been archived](archiving_a_project.md). Simply click on the **Archived** option in your *Projects* page to view your archived projects.
 
-<img style="display:block;margin:auto;max-width:100%" src="../projects-img/customizing_project_list_view_7_annotated.png" title="Step 7">
+<img style="display:block;margin:auto;max-width:100%" src="../projects-img/customizing_project_list_view_7_annotated.png" alt="Projects page, with the Archived tab boxed.">
 
 Your archived projects will always appear in alphabetical order.

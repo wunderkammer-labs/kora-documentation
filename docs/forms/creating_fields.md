@@ -27,7 +27,7 @@ Follow these steps to create a new field:
 
 	 <img style="display:block;margin:auto;max-width:100%" src="../forms-img/creating_fields_4_annotated.png" width="100%" title="Additional Options">
 
-5. Once you have completed your field form, click the blue **Create Field** button on the bottom of the page.
+5. Once you have completed your field form, click the green **Create Field** button on the bottom of the page.
 
     <img style="display:block;margin:auto;max-width:100%" src="../forms-img/creating_fields_5_annotated.png" width="100%" title="Click Create Field">
 

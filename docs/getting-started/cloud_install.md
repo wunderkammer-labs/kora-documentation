@@ -9,38 +9,38 @@ This guide is for installing Kora in a [Reclaim Cloud](https://reclaim.cloud/) e
 ## Set up Scalable Cloud Environment
 1. After creating an account, begin from your Dashboard. Select "Create New Environment" in the middle:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_0.1_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_0.1_annotated.png" alt="Reclaim Cloud dashboard, with the Create New Environment button in the middle boxed.">
 
     Or "NEW ENVIRONMENT" in the top-left:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_0.2_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_0.2_annotated.png" alt="Reclaim Cloud dashboard, with the New Environment button at the top left boxed.">
 
 
 1. In the modal that appears, Select PHP Tab. It will look like this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_1_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_1_annotated.png" alt="Window for a new environment, with the PHP tab boxed.">
 
 1. Turn on SSL by clicking "SSL" in left panel area, then toggling the switch at the top of the middle panel to "On".
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_2_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_2_annotated.png" alt="SSL settings for the new environment, with the SSL block and the switch turned to On boxed.">
 
 1. Return to the Apache Layer view by clicking on it, which is the blue block with a red feather in the middle.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_46_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_46_annotated.png" alt="New environment window, with the blue Apache block boxed.">
 
-    Leave Apache layer as-is; Click on "SQL" layer under it to add MySQL Layer. Use the dropdown on this block to change from MariaDB to MySQL SE 8.0.20.
+    Leave Apache layer as-is; Click on "SQL" layer under it to add MySQL Layer. Use the dropdown on this block to change from MariaDB to MySQL CE 8.0.20.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_3_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_3_annotated.png" alt="SQL settings, with the version list and the choice for MySQL CE 8.0.20 boxed.">
 
 1. While still viewing the settings for the Apache layer, in middle panel area, use the PHP dropdown menu to change to version 7.2.32.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_4_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_4_annotated.png" alt="Apache settings, with the PHP version list and version 7.2.32 boxed.">
 
-    In the same area area, use slider for "Application Servers" to set Scaling Limit to at least 8 cloudlets, which will set the max reserve to at least Kora's minimum RAM requirement of 1 GB. The reserve can be set higher than this, if desired; doing so will allow your environment to use more CPU and/or RAM if your installation requires it at some future time. You will only be charged for higher processing power if your Kora website has enough people using it simultaneously to require the extra resources.
+    In the same area, use slider for "Application Servers" to set Scaling Limit to at least 8 cloudlets, which will set the max reserve to at least Kora's minimum RAM requirement of 1 GB. The reserve can be set higher than this, if desired; doing so will allow your environment to use more CPU and/or RAM if your installation requires it at some future time. You will only be charged for higher processing power if your Kora website has enough people using it simultaneously to require the extra resources.
 
     Leave the reserved level on 1 cloudlet.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_5.1_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_5.1_annotated.png" alt="Apache settings, with the reserved cloudlets, the scaling limit and the scaling slider boxed.">
 
 1. Click on "SQL" block to adjust the MySQL Layer settings. In middle panel area, use slider for "Application Servers" to set Scaling Limit to at least 8 cloudlets, which will set the max reserve to at least Kora's minimum RAM requirement of 1 GB. Either leave the reserved level at its default of 3 cloudlets, or drop it to 1 cloudlet.
 
@@ -48,7 +48,7 @@ This guide is for installing Kora in a [Reclaim Cloud](https://reclaim.cloud/) e
 
     The minimum settings would look like this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_6_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_6_annotated.png" alt="MySQL settings, with the MySQL block, the reserved cloudlets, the scaling limit and the scaling slider boxed.">
 
 1. Feel free to review all these settings again, but you can always adjust these later if needed (see the section, "[Alter Cloud Environment After Creation](#alter-cloud-environment-after-creation)" below). When ready, click "Create" in lower-right to initialize the environment.
 
@@ -58,34 +58,34 @@ This guide is for installing Kora in a [Reclaim Cloud](https://reclaim.cloud/) e
 
     In your dashboard, your newly initialized environment's components will be visible. There will be a notification on the right-hand side informing you that this process has completed. you can hover on that notification to make the "X" visible, then click on it to dismiss this notification.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_7_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_7_annotated.png" alt="Message saying that the environment was created, with the X for dismissing it boxed.">
 
 
 1. Hover over the "Node" contained within "SQL Databases" and click icon for "Open in Browser".
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_8_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_8_annotated.png" alt="SQL Databases node in the dashboard, with the Open in Browser icon boxed.">
 
 1. This will open a new tab with a phpMyAdmin login screen.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_9_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_9_annotated.png" alt="phpMyAdmin login page with boxes for the username and password.">
 
     Use credentials from the MySQL email to log into phpMyAdmin; the username is commonly root.
 
 1. Once logged in, the main dashboard will load.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_10_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_10_annotated.png" alt="phpMyAdmin main page, with the User accounts tab boxed.">
 
     Click the tab for "User Accounts" in the top menu, highlighted in the screenshot above. This will bring up the list of existing users.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_11_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_11_annotated.png" alt="User accounts overview in phpMyAdmin, with the Add user account link boxed.">
 
 1. Click on "Add user account" (highlighted in the previous screenshot) to reach the page for adding new database users.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_12_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_12_annotated.png" alt="Add user account page in phpMyAdmin before it is filled in.">
 
 1. In "User name" field, write kora. Leave the "Host name" defaulted to the "Any host" dropdown selection and the default text field content. For the password, click the "Generate" button for "Generate password." This will populate both password text boxes and provide a plain-text display of the generated password. Copy this password somewhere safe as you will need it when setting up Kora. Finally, check the box for "Create database with same name and grant all privileges."
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_13_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_13_annotated.png" alt="Add user account page, with the username kora, the Generate button, the covered-up password and the option to create a database with the same name boxed.">
 
 1. Scroll to bottom and click "Go" button in lower-right.
 
@@ -95,15 +95,15 @@ This guide is for installing Kora in a [Reclaim Cloud](https://reclaim.cloud/) e
 
 1. In the dashboard, hover over "Application Servers" and click on the wrench icon, for "Config."
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_14_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_14_annotated.png" alt="Application Servers in the dashboard, with the wrench icon labeled Config boxed.">
 
     This will bring up a panel at the bottom of the window, with a tab labeled "Application Servers : Configs".
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_15_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_15_annotated.png" alt="Application Servers : Configs tab, with folders on the left and right.">
 
 1. On left-hand side of this panel, scroll down and select "php.ini." The file will load on the right-hand side, as a new tab labeled "php.ini."
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_16_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_16_annotated.png" alt="Configs tab, with php.ini boxed in the folder list and as an open tab.">
 
 1. Use the built-in "Search" function to locate each of these modules:
 
@@ -111,7 +111,7 @@ This guide is for installing Kora in a [Reclaim Cloud](https://reclaim.cloud/) e
 
     Each of their code blocks will look similar to this one, for `gd`:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_17_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_17_annotated.png" alt="php.ini with a search for gd. The search button, the search word and the gd code block are boxed.">
 
     Some modules will have more lines in their block than others. For instance, `imagick` has a comment line with the url where the module is found, the line for enabling the extension, and then two lines for configuring the module.
 
@@ -143,17 +143,17 @@ This guide is for installing Kora in a [Reclaim Cloud](https://reclaim.cloud/) e
 
 1. After saving, hover on "Application Servers" and click on the icon for "Restart Nodes."
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_18_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_18_annotated.png" alt="Application Servers in the dashboard, with the Restart Nodes icon boxed.">
 
     Click "Yes" for the warning for "Restart Apache nodes?" Wait for the notification indicating that the nodes have been successfully restarted.
 
 1. Next, hover on "Application Servers" and click on the icon for "Open in Browser"
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_19_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_19_annotated.png" alt="Application Servers in the dashboard, with the Open in Browser icon boxed.">
 
     New tab will open with a page displaying information generated by the function `phpinfo()`. The top of it will look like this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_20_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_20_annotated.png" alt="Top of the PHP information page, showing PHP Version 7.2.32.">
 
      You can use this page to confirm that all eleven of these modules have been loaded; those that are loaded have their own section headings. If any are not loaded, return to the php.ini file to confirm you properly deleted the semi-colon from the `extension=...` line that corresponds to the module in question.
 
@@ -169,11 +169,11 @@ When creating your new Kora website, you have two basic options for how your URL
 
 1. Back at the dashboard, hover on "Application Servers" and click on icon for "Web SSH"
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_21_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_21_annotated.png" alt="Application Servers in the dashboard, with the Web SSH icon boxed.">
 
 1. Display will open with an SSH terminal
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_22_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_22_annotated.png" alt="Web SSH tab with an empty terminal prompt.">
 
 1. Use the following command to navigate to the directory just above your environment's Document Root (contents of Document Root is what's visible via your environment's URL)
 
@@ -181,7 +181,7 @@ When creating your new Kora website, you have two basic options for how your URL
 
     You can either type this code in, or copy it and then paste it into the terminal using a keyboard shortcut. Your terminal will look like this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_23_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_23_annotated.png" alt="Terminal after the cd command. The prompt now ends in ~/webroot.">
 
 
 1. Open a new browser tab and navigate to [https://github.com/matrix-msu/kora](https://github.com/matrix-msu/kora). Click the green "Code" button. Right-click on "Download ZIP" and copy this file's URL. The screenshots below show an older version, so the file name in them is different.
@@ -192,7 +192,7 @@ When creating your new Kora website, you have two basic options for how your URL
 
 1. Hit "Enter" and let the command run. During the file transfer process, your terminal will look similar to this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_24_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_24_annotated.png" alt="Terminal while wget downloads the Kora zip file.">
 
     The file will be named the last part of the URL where you fetched it from. In this example, the name is `master.zip`. If needed, you can run the command `ls` to view a list of the directory's contents. The newly-added zip file should be listed.
 
@@ -202,7 +202,7 @@ When creating your new Kora website, you have two basic options for how your URL
 
     The system will create a new directory with the contents of this zip in a directory "kora-[zip-file-name]". In this example, the directory is named "kora-master"; if needed, you can again use `ls` to confirm the directory's name. You can also see the name of the directory at the beginning of each line that displays after running the `unzip` command:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_25_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_25_annotated.png" alt="Terminal after the unzip command, listing the unpacked files.">
 
 
 1. Use the move command to rename the directory as "kora". Be sure to use the exact directory name that displayed. An example of this command is:
@@ -217,7 +217,7 @@ When creating your new Kora website, you have two basic options for how your URL
 
     After the `mv` and `cd` commands, your terminal will look similar to this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_26_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_26_annotated.png" alt="Terminal after the mv and cd commands. The prompt now ends in ~/webroot/kora.">
 
 1. Use the copy command `cp` to make a new copy of the ".env.example" file, but with the name ".env" This command looks like:
 
@@ -225,7 +225,7 @@ When creating your new Kora website, you have two basic options for how your URL
 
     When `cp` is successful, there won't be a message; the terminal will simply create a new line with the command prompt. So your terminal will look like this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_27_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_27_annotated.png" alt="Terminal after copying .env.example to .env, with a new empty prompt.">
 
 1. Use the `nano` file editing program built into this version of Linux to make changes to the .env file. The command is:
 
@@ -233,7 +233,7 @@ When creating your new Kora website, you have two basic options for how your URL
 
     This file will look similar to this when displayed by `nano`:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_35_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_35_annotated.png" alt="The .env file open in nano, showing the database settings.">
 
     You can navigate around this file by using the directional arrows on your keyboard. Locate the block of lines that say:
 
@@ -252,7 +252,7 @@ When creating your new Kora website, you have two basic options for how your URL
 
     (You can see how this file will appear after editing in the screenshot below, in Step 15.)
 
-1. Leave the rest of this file alone. Use the proper keyboard shortcut for exiting nano on your computer; for a Windows machine, this is crtl + x. The system will ask you if you wish to save your changes; hit "y" for yes. Then hit "enter" to confirm that the file name is ".env"
+1. Leave the rest of this file alone. Use the proper keyboard shortcut for exiting nano on your computer; for a Windows machine, this is ctrl + x. The system will ask you if you wish to save your changes; hit "y" for yes. Then hit "enter" to confirm that the file name is ".env"
 
 1. Now, change your directory to public:
 
@@ -264,7 +264,7 @@ When creating your new Kora website, you have two basic options for how your URL
 
     After you have done this, your terminal will look similar to this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_36_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_36_annotated.png" alt="Terminal after copying .htaccess.example to .htaccess in the public folder.">
 
 1. Next, edit this file, again using `nano`
 
@@ -278,7 +278,7 @@ When creating your new Kora website, you have two basic options for how your URL
 
     It is also highlighted in this image:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_37_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_37_annotated.png" alt="The .htaccess file, with the RewriteBase lines boxed.">
 
     From the final line of this section of code, remove `#` and then change "/your_base_url" to "/kora". This tells the system that your Kora install's url will be **https://example.org/kora** (if your subdirectory is something different, change this line accordingly)
 
@@ -296,7 +296,7 @@ When creating your new Kora website, you have two basic options for how your URL
 
 1. Once this finishes, your terminal will look similar to this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_38_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_38_annotated.png" alt="Terminal after the installation finishes, with messages about folder access and the admin password covered up.">
 
     **INCREDIBLY IMPORTANT**: You *must* copy the last line generated here in the successful installation message (outlined above), which has your password for the generated username of "admin". Paste this somewhere safe, where you will not lose it!
 
@@ -331,25 +331,25 @@ When creating your new Kora website, you have two basic options for how your URL
 
     Once you have run this command, your terminal will look similar to this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_39_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_39_annotated.png" alt="Terminal after the ln command creates the symbolic link in the ROOT folder.">
 
 At this point you may skip the next sub-section and proceed to the next section, "[Further Configure Kora Once Installed](#further-configure-kora-once-installed)."
 
-### Installation via GitHub Repository and Cloud's Development Manager
+### Installation via GitHub Repository and Cloud's Deployment Manager
 
 The second option for configuring your webpage's URL is to have it accessible at a main-level domain (or, technically in the case of the Reclaim Cloud-provided URLS, subdomain). Auto-generated Reclaim Cloud URLs are usually in the form of **https://[environment-name].us.reclaim.cloud**. In this example, your Kora installation would be accessible at this URL, without an additional subdirectory on the end. (For an explanation of the subdirectory URL case, please see the previous sub-section, "[Installation via Zipped File as a URL Subdirectory](#installation-via-zipped-file-as-a-url-subdirectory).")
 
 1. In the dashboard, hover on the line "Deployments" for your environment, and click on "Deploy from Git / SVN."
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_28_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_28_annotated.png" alt="Deployments in the dashboard, with the Deploy from Git / SVN icon boxed.">
 
 1. This will open a new modal, for configuring a repository from which to pull files.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_29_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_29_annotated.png" alt="Deploy to Application Servers window, open to the Git / SVN tab.">
 
     Click on the dropdown menu for "Repository" and choose "Add New Repository."
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_30_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_30_annotated.png" alt="Deploy window, with the arrow for the Repository list and the Add New Repository choice boxed.">
 
 1. Another new modal will open, for adding a new repository. In this modal, give this configuration a name; for instance "Kora," since this will be pointed at the official Kora repository managed by Matrix at MSU. Point it at this repository by pasting in the following address into the "URL" text box:
 
@@ -357,31 +357,31 @@ The second option for configuring your webpage's URL is to have it accessible at
 
     Leave the "Branch" text box with its default "master" text. The modal should look similar to this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_31_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_31_annotated.png" alt="Add Repository window, with the name Kora, the URL, the branch and the Add button boxed.">
 
-1. Click "Add" on this modal (highlighted above), which will return you to the previous modal with "Kora" selected for the "Repository." Again leave "Branch" text as defaulted to "master"; additionally, also leave the "Path" text box with its "ROOT" default. Click "Deploy" in the lower-right to have the Development Manager transfer all of the files from the kora repository on GitHub into your environment's ROOT folder.
+1. Click "Add" on this modal (highlighted above), which will return you to the previous modal with "Kora" selected for the "Repository." Again leave "Branch" text as defaulted to "master"; additionally, also leave the "Path" text box with its "ROOT" default. Click "Deploy" in the lower-right to have the Deployment Manager transfer all of the files from the kora repository on GitHub into your environment's ROOT folder.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_42_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_42_annotated.png" alt="Deploy window with the Kora repository chosen and the Deploy button boxed.">
 
 1. Currently, your ROOT folder is set as your URL's DocumentRoot, but this would be quite insecure for your Kora application, so this must be changed. To do so, once again hover over "Application Servers" and again click on wrench icon for "Config."
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_14_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_14_annotated.png" alt="Application Servers in the dashboard, with the wrench icon labeled Config boxed.">
 
     This will bring up the "Application Servers : Configs" tab in the bottom panel.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_15_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_15_annotated.png" alt="Application Servers : Configs tab, with folders on the left and right.">
 
 1. In the left-hand pane of this panel, click on the "conf" folder.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_15.1_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_15.1_annotated.png" alt="Configs tab, with the conf folder boxed.">
 
     This will show its contents in the right-hand pane. Double-click on the file, "httpd.conf"
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_43_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_43_annotated.png" alt="Contents of the conf folder, with the file httpd.conf boxed.">
 
 1. Search this file for "DocumentRoot," which should find four matches. The first two, shown in the image below, are in a section where DocumentRoot is defined as a directory tree leading to "ROOT"
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_44_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_44_annotated.png" alt="httpd.conf with a search for DocumentRoot. The number of matches and the line ending in webroot/ROOT are boxed.">
 
     Change this line by adding "/public", to read as follows:
 
@@ -413,19 +413,22 @@ The second option for configuring your webpage's URL is to have it accessible at
 
 1. After your nodes restart, hover on "Application Servers" again and click on icon for "Web SSH"
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_32_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_32_annotated.png" alt="Application Servers in the dashboard, with the Web SSH icon boxed.">
 
 1. The panel at the bottom will open a new tab with an SSH terminal.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_22_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_22_annotated.png" alt="Web SSH tab with an empty terminal prompt.">
 
-1. Use the following command to navigate to the directory where the Development Manager has transferred all the kora repository files to:
+1. Use the following command to navigate to the directory where the Deployment Manager has transferred all the kora repository files to:
 
         cd /var/www/webroot/ROOT
 
+    !!! note
+        Some of the terminal screenshots in this section were taken with Kora in a folder called "kora", so they show `~/webroot/kora`. If you are following this section, your prompt will show `~/webroot/ROOT` instead. The commands are the same.
+
     Your terminal will look like this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_33_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_33_annotated.png" alt="Terminal after the cd command. The prompt now ends in ~/webroot/ROOT.">
 
 1. Use the copy command `cp` to make a new copy of the ".env.example" file, but with the name ".env" This command looks like:
 
@@ -433,7 +436,7 @@ The second option for configuring your webpage's URL is to have it accessible at
 
     When `cp` is successful, there won't be a message; the terminal will simply create a new line with the command prompt. So your terminal will look like this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_34_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_34_annotated.png" alt="Terminal after copying .env.example to .env, with a new empty prompt.">
 
 1. Use the `nano` file editing program built into this version of Linux to make changes to the .env file. The command is:
 
@@ -441,7 +444,7 @@ The second option for configuring your webpage's URL is to have it accessible at
 
     This file will look similar to this when displayed by `nano`:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_35_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_35_annotated.png" alt="The .env file open in nano, showing the database settings.">
 
     You can navigate around this file by using the directional arrows on your keyboard. Locate the block of lines that say:
 
@@ -460,7 +463,7 @@ The second option for configuring your webpage's URL is to have it accessible at
 
     (You can see how this file will appear after editing in the screenshot below, in Step 19.)
 
-1. Leave the rest of this file alone. Use the proper keyboard shortcut for exiting nano on your computer; for a Windows machine, this is crtl + x. The system will ask you if you wish to save your changes; hit "y" for yes. Then hit "enter" to confirm that the file name is ".env"
+1. Leave the rest of this file alone. Use the proper keyboard shortcut for exiting nano on your computer; for a Windows machine, this is ctrl + x. The system will ask you if you wish to save your changes; hit "y" for yes. Then hit "enter" to confirm that the file name is ".env"
 
 1. Now, change your directory to public:
 
@@ -472,7 +475,7 @@ The second option for configuring your webpage's URL is to have it accessible at
 
     After you have done this, your terminal will look similar to this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_36_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_36_annotated.png" alt="Terminal after copying .htaccess.example to .htaccess in the public folder.">
 
 1. Next, edit this file, again using `nano`
 
@@ -486,11 +489,11 @@ The second option for configuring your webpage's URL is to have it accessible at
 
     It is also highlighted in this image:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_37_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_37_annotated.png" alt="The .htaccess file, with the RewriteBase lines boxed.">
 
     From the final line of this section of code, remove `#` and then change "/your_base_url" to "/kora". This tells the system that your Kora install's url will be **https://example.org/kora** (if your subdirectory is something different, change this line accordingly)
 
-1. Save this file using the same process as explained in the case of editing ".env" above. Leave the file name as "".htaccess".
+1. Save this file using the same process as explained in the case of editing ".env" above. Leave the file name as ".htaccess".
 
 1. Navigate upward to the main kora directory:
 
@@ -504,7 +507,7 @@ The second option for configuring your webpage's URL is to have it accessible at
 
 1. Once this finishes, your terminal will look similar to this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_38_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_38_annotated.png" alt="Terminal after the installation finishes, with messages about folder access and the admin password covered up.">
 
     **INCREDIBLY IMPORTANT**: You *must* copy the last line generated here in the successful installation message (outlined above), which has your password for the generated username of "admin". Paste this somewhere safe, where you will not lose it!
 
@@ -530,7 +533,7 @@ The second option for configuring your webpage's URL is to have it accessible at
 
 Once finished with either of the subsections in the previous section of this guide, your Kora installation should be properly configured and now accessible via your browser. Hover on "Application Servers" as you have done previously and select "Open in Browser".
 
-* If you set up Kora with a subdirectory URL, the phpinfo() page you previously visited in Step 7 of the section, "[Set up MySQL Database](#set-up-mysql-database)" will again open. Add "/kora" to the URL and load this page, which should be the Kora login screen.
+* If you set up Kora with a subdirectory URL, the phpinfo() page you previously visited in Step 7 of the section, "[Configure PHP Modules](#configure-php-modules)" will again open. Add "/kora" to the URL and load this page, which should be the Kora login screen.
 
 If you successfully reached the Kora login page, **Congratulations!** Your install is at least partially working!
 
@@ -634,18 +637,18 @@ To check whether or not your installation works properly:
 1. [Create a Field](../forms/creating_fields.md) in that project *with the field type set to one of the File types* (setting it to "Documents" will give the greatest flexibility for uploading any file to test).
 1. And finally, [create a Record](../records/creating_a_record.md) where you upload an example file.
 
-If the creation of that Record with an uploaded file succeeds, such that the uploaded file is viewable or downloadable when clicked upon, everything should be configured properly. If this fails, please check that you have properly enabled all the PHP modules noted in Step 3 of "[Configure PHP Modules](#configure-php-modules)," and properly set the permission levels described in either Step 20 of "[Installation via Zipped File as a URL Subdirectory](#installation-via-zipped-file-as-a-url-subdirectory)," or Step 24 of "[Installation via GitHub Repository and Cloud's Development Manager](#installation-via-github-repository-and-clouds-development-manager)."
+If the creation of that Record with an uploaded file succeeds, such that the uploaded file is viewable or downloadable when clicked upon, everything should be configured properly. If this fails, please check that you have properly enabled all the PHP modules noted in Step 3 of "[Configure PHP Modules](#configure-php-modules)," and properly set the permission levels described in either Step 20 of "[Installation via Zipped File as a URL Subdirectory](#installation-via-zipped-file-as-a-url-subdirectory)," or Step 24 of "[Installation via GitHub Repository and Cloud's Deployment Manager](#installation-via-github-repository-and-clouds-deployment-manager)."
 
-## Alter Cloud Environment After creation
+## Alter Cloud Environment After Creation
 
-In some cases, it may be necessary for you to adjust the environment into which you've installed Kora. For instance, if you find your Kora website is quite popular and needs more RAM, CPU, or Storage than you original configured, you can alter the environment.
+In some cases, it may be necessary for you to adjust the environment into which you've installed Kora. For instance, if you find your Kora website is quite popular and needs more RAM, CPU, or Storage than you originally configured, you can alter the environment.
 
 Hover on the environment and click on the icon for "Change Environment Topology":
 
-<img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_45_annotated.png" title="">
+<img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_45_annotated.png" alt="Environment in the dashboard, with the Change Environment Topology icon boxed.">
 
 The environment configuration modal will open, where you can make the necessary adjustments. For instance, you can increase the Scaling Limits for either your Apache/PHP layer or MySQL layer. You can also increase the disk limit of either. The disk limit setting is highlighted in this screenshot:
 
-<img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_5.2_annotated.png" title="">
+<img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/cloud_install_5.2_annotated.png" alt="Environment settings, with the Disk Limit of 50 GB boxed.">
 
 If increasing disk size, be sure to adjust the size on the Apache/PHP layer, as this is the one that corresponds to your Kora installation files; the disk limit on your MySQL layer corresponds to the database itself and is unlikely to need an adjustment upward from its default.

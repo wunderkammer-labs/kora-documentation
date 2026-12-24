@@ -10,7 +10,7 @@ In the case of Kora, this architecture is hierarchical, in which relevant compon
 
 ## Kora Installation
 
-A Kora installation can have any number of discreet projects (more on Projects below). For the most part, each project in a Kora installation is its own silo. The only exception to this is that from within the Kora installation, admins can search across multiple projects (cross-project searching). In addition, the Kora API can be used to display, search, and/or browse records from across multiple projects from the same installation, in one public website.
+A Kora installation can have any number of discrete projects (more on Projects below). For the most part, each project in a Kora installation is its own silo. The only exception to this is that from within the Kora installation, admins can search across multiple projects (cross-project searching). In addition, the Kora API can be used to display, search, and/or browse records from across multiple projects from the same installation, in one public website.
 
 While a Kora installation can contain any number of projects, you might also feel the need to install more than one instance of Kora on a server, for instance to isolate one specific project in its own API-accessible container.
 

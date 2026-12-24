@@ -8,7 +8,7 @@ Follow the steps below to import a form:
 
     <img style="display:block;margin:auto;max-width:100%" src="../forms-img/importing_a_form_1_annotated.png" width="100%" title="Import Form Setup">
 
-2. In the **Import Form Setup** page, either drag and drop your form file from you computer into the box or choose the **Select the Form File here** option to choose it through a file browser.
+2. In the **Import Form Setup** page, either drag and drop your form file from your computer into the box or choose the **Select the Form File here** option to choose it through a file browser.
 
     <img style="display:block;margin:auto;max-width:100%" src="../forms-img/importing_a_form_2_annotated.png" width="100%" title="Select File in the Import Form Setup Page">
 

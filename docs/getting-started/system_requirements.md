@@ -54,7 +54,7 @@ After confirming the environment is a LAMP Stack with the appropriate version le
 
 Install the versions of these packages that correspond to the version of PHP you have installed as a part of your LAMP Stack.
 
-If other issues arise, it may be that some other PHP modules not included in the core PHP installation or packages listed above are also required. Kora is build on the Laravel PHP Framework, so it is possible one of [its required PHP modules](https://laravel.com/docs/7.x#server-requirements) is missing from your server environment and so the culprit.
+If other issues arise, it may be that some other PHP modules not included in the core PHP installation or packages listed above are also required. Kora is built on the Laravel PHP Framework, so it is possible one of [its required PHP modules](https://laravel.com/docs/7.x#server-requirements) is missing from your server environment and so the culprit.
 
 ## Enabling *mod_rewrite*
 
@@ -72,7 +72,7 @@ This sometimes requires finding the ".conf" file for your version of Apache, whi
 
         echo "<?php phpinfo(); ?>" > server-readout.php
 
-2. Once created, you can navigate to this file in your brower: http(s)://your.domain.name/server-readout.php.
+2. Once created, you can navigate to this file in your browser: http(s)://your.domain.name/server-readout.php.
 
     This page has a ton of sensitive information, so you should not leave it up for long. It has a banner similar to this at the top:
 
@@ -80,7 +80,7 @@ This sometimes requires finding the ".conf" file for your version of Apache, whi
 
     Scrolling down to the section called "apache2handler" or similar, you will find the apache root directory — which will contain the relevant ".conf" file — as well as confirmation that `mod_rewrite` is loaded generally as a module, as noted in this screenshot:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/system_requirements_2_annotated.png" title="PHP Info page banner">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/system_requirements_2_annotated.png" alt="Apache section of the PHP Info page, with the Server Root line and mod_rewrite in the list of loaded modules boxed.">
 
 3. If the `mod_rewrite` module is not loaded, use the version of apache your environment is running to search for case specific instructions on how to load it. For instance, for an environment using a default version of apache2, you might run the following commands one at a time:
 
@@ -93,7 +93,7 @@ This sometimes requires finding the ".conf" file for your version of Apache, whi
 
 ### 'Upstream' configuration of AllowOverride setting
 
-The DigitalOcean-oriented Kora installation guide (which is most relevant to installing Kora in any kind of barebones server environment) directs you to further configure mod_rewrite-related settings via your Virtual Host .conf file (see []()). However, there are potential benefits to making this configuration further 'upstream', so to speak, in your server environment. It you would instead like to take advantage of these benefits, you can instead complete the following steps, and then omit the steps related to AllowOverride later on.
+The DigitalOcean-oriented Kora installation guide (which is most relevant to installing Kora in any kind of barebones server environment) directs you to further configure mod_rewrite-related settings via your Virtual Host .conf file (see "[Virtual Host Configuration](installing_kora_lamp.md#virtual-host-configuration-for-a-domain-or-subdomain-url-installation)"). However, there are potential benefits to making this configuration further 'upstream', so to speak, in your server environment. If you would instead like to take advantage of these benefits, you can instead complete the following steps, and then omit the steps related to AllowOverride later on.
 
 1. For an 'upstream' configuration, you will next need to navigate to the aforementioned apache2 directory; in a DigitalOcean droplet with Ubuntu 22.04 and Apache2, this is at `/etc/apache2`. Inside of this directory will be the relevant "apache2.conf" file. (In the case of an environment using "httpd", this file will be named "httpd.conf" and may be nested further into an `httpd` directory.)
 
@@ -119,21 +119,21 @@ The DigitalOcean-oriented Kora installation guide (which is most relevant to ins
 
     This defaulted setup is acceptable for all cases of Kora installs described in this documentation. However, if you have multiple domains running in the same server and do not want to enable mod_rewrite for all of them, you could instead insert the following new code block below the unaltered `<Directory /var/www/>` one.
 
-        <Directory var/www/kora/public>
+        <Directory /var/www/kora/public>
             Options Indexes FollowSymLinks
-            AllowOverride None
+            AllowOverride All
             Require all granted
         </Directory>
 
     This new block will only apply to the Kora public directory. If your Kora files are in some other directory (such as `/var/www/public_html/kora/public`), change the code accordingly.
 
-6. Save this change; if using SSH or Terminal, do this by exiting with the key combination "ctrl + x", and then hitting "y" to agree to saving the file. It will ask for the file name to be saved, but default to the file's current name, which is what you'll want. Hit "Enter" to save and exit nano.
+3. Save this change; if using SSH or Terminal, do this by exiting with the key combination "ctrl + x", and then hitting "y" to agree to saving the file. It will ask for the file name to be saved, but default to the file's current name, which is what you'll want. Hit "Enter" to save and exit nano.
 
-7. After adjusting this file, reload your apache2. Once again, if yours is the generic version, use:
+4. After adjusting this file, reload your apache2. Once again, if yours is the generic version, use:
 
         sudo systemctl reload apache2
 
-Once finished, `mod_overwrite` will be enabled for your root directory.
+Once finished, `mod_rewrite` will be enabled for your root directory.
 
 **Important: Remember to delete the .php page you created, containing your server information.** This can be done via SSH or Terminal, when located in its directory, with the command:
 

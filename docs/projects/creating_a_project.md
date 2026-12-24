@@ -8,7 +8,7 @@ To create a project:
 
     <img style="display:block;margin:auto;max-width:100%" src="../projects-img/creating_a_project_1_annotated.png" title="Click Create New Project">
 
-2. On the *New Project* page, enter the name of the your project in the **Project Name** field. This is a required field.
+2. On the *New Project* page, enter the name of your project in the **Project Name** field. This is a required field.
 
     <img style="display:block;margin:auto;max-width:100%" src="../projects-img/creating_a_project_2_annotated.png" title="Enter the Name of your Project">
 

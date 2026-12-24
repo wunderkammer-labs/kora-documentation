@@ -4,7 +4,7 @@ title: Editing your Kora Installation Configuration
 
 # Editing your Kora Installation Configuration
 
-The configuration file controls core settings for your Kora site. You can change the site address, email details, upload limits, and service keys here. You do not need deep server knowledge, but take a quick backup before you start.
+The Kora Configuration File page controls who can register for your Kora site and holds the keys for reCAPTCHA and GitLab. You do not need deep server knowledge, but take a quick backup before you start.
 
 ## Before you change settings
 
@@ -15,36 +15,35 @@ The configuration file controls core settings for your Kora site. You can change
 ## Open the configuration page
 
 1. Sign in to Kora.
-2. Open the main menu in the top right.
-3. Choose Management, then choose Kora Configuration File. A page opens with text boxes for each setting.
+2. Click the menu icon in the top right corner of the page.
+3. Click **Management** at the bottom of the side menu, then click **Kora Configuration File**.
 
-## Update common settings
+    <img style="display:block;margin:auto;max-width:100%" src="../management-img/editing_your_kora_installation_configuration_1_annotated.png" alt="Kora dashboard with the side menu open. The menu icon at the top right, the Management heading and the Kora Configuration File link are boxed.">
 
-- **Site URL (APP_URL)**  
-  Type the full web address for your Kora site. Use `https://` if you have a certificate. Example `https://kora.example.org`.
+## Update the settings
 
-- **Mail settings (MAIL_HOST, MAIL_FROM_ADDRESS, MAIL_FROM_NAME, MAIL_USER, MAIL_PASSWORD)**  
-  Fill these only if your installation still uses an SMTP server. Use the host name, the address you want to appear in messages, and the login details from your email provider. If your institution has disabled email, leave these as they are.
+<img style="display:block;margin:auto;max-width:100%" src="../management-img/editing_your_kora_installation_configuration_2_annotated.png" alt="Kora Configuration File page, with the Allow Public Registration checkbox and text boxes for the reCAPTCHA and GitLab settings. The Update Configuration File button is boxed.">
 
-- **reCAPTCHA keys**  
-  Paste the public and private keys you created in the Google reCAPTCHA console. Make sure the keys match the domain you set in APP_URL.
+- **Allow Public Registration?**  
+  Leave this checked if anyone may sign up for an account on your site. Uncheck it if people should only join by invitation.
 
-- **Upload size**  
-  If your host allows it, adjust the upload size to match your needs. Set the PHP limits in your hosting control panel (`upload_max_filesize` and `post_max_size`) and keep these values in sync with the fields on this page. Ask your host if you are unsure.
+- **Recaptcha Public Key and Recaptcha Private Key**  
+  Paste the public and private keys you created in the Google reCAPTCHA console. Make sure the keys match the domain of your Kora site.
 
-- **API tokens**  
-  Rotate tokens in the Management area if one is ever exposed. Update any external tools that rely on those tokens after you rotate them.
+- **Gitlab Client, Gitlab Client ID and Gitlab Client Secret**  
+  Fill these in only if people sign in to your Kora site with GitLab. They cannot contain spaces. See [Advanced Configuration of Kora](../getting-started/advanced_configuration.md) for how to get these values.
+
+!!! note
+    The site address, email server and upload size are not on this page. Older versions of Kora showed email settings here. Upload size is set in PHP: use `upload_max_filesize` and `post_max_size` in your hosting control panel, or see [Advanced Configuration of Kora](../getting-started/advanced_configuration.md). API tokens have [their own page](managing_api_tokens.md).
 
 ## Save and apply
 
-1. When you finish editing, click Update Configuration File at the bottom of the page.
+1. When you finish editing, click **Update Configuration File** at the bottom of the page.
 2. Wait for the success message. If you see an error, check for typos and try again.
-3. If you changed the site URL, sign out and sign back in to confirm it works.
 
 ## If something goes wrong
 
 - If the site stops loading after a change, restore the `.env` backup you made and try again.
-- If email stops working, put the previous mail values back and send a single password reset to test.
 - If you see a cache warning, clear it with `php artisan config:clear` over SSH, then reload the site.
 
 Keep a short note of what you changed and when. It will help you and other administrators later.

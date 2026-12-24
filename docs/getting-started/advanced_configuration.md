@@ -10,7 +10,7 @@ This document explains some advanced features of Kora, which may only need to be
 
 If your installation will exist at a URL with a subdirectory, it is important to adjust the ".htaccess" file inside of "public" to reflect this. **Note**: This is *only* applicable to a Kora installation accessible by subdirectory and *not* for one existing at a domain-level or subdomain-level URL. For an explanation of these circumstances, please see the ["Create Kora Installation URLs" part of the Reclaim/DoOO Installation guide](installing_kora_domains.md#create-kora-installation-urls).
 
-1. If you have not yet done so, confirm that `mod_rewrite`. See "[Enabling *mod_rewrite*](system_requirements.md#enabling-mod_rewrite)" section of the "System Requirements" documentation.
+1. If you have not yet done so, confirm that `mod_rewrite` is enabled. See "[Enabling *mod_rewrite*](system_requirements.md#enabling-mod_rewrite)" section of the "System Requirements" documentation.
 
 1. Edit the ".htaccess" file inside the "public" directory.
 
@@ -52,7 +52,7 @@ A Kora installation relies on default values for memory and storage usage by PHP
 
 If your server environment allows overwrites via the .htaccess file, simply edit this file and remove the `#` before each attribute to enable the overwrite. For editing instructions, see links to multiple explanations in the section above, "[Using *mod_rewrite* in Kora](#using-mod_rewrite-in-kora)".
 
-In some cases however, such as in Domain of One's Own or other [Reclaim Hosting](https://reclaimhosting.com)-provided environments, these values cannot overwritten via this method. Instead, these values may be managed by the provided server graphical interface; in the case of Reclaim Hosting, this is the cPanel. In this example, these values are managed by a cPanel application called "MultiPHP INI Editor."
+In some cases however, such as in Domain of One's Own or other [Reclaim Hosting](https://reclaimhosting.com)-provided environments, these values cannot be overwritten via this method. Instead, these values may be managed by the provided server graphical interface; in the case of Reclaim Hosting, this is the cPanel. In this example, these values are managed by a cPanel application called "MultiPHP INI Editor."
 
 1. To adjust these values, begin by clicking on this application.
 
@@ -101,7 +101,7 @@ This option will be tied to one specific user's GitLab account.
 1. Click "Update Configuration File" to save these settings.
 
 !!! warning
-    The GitLab text boxes cannot contain any spaces in between characters (spaces at the beginning or end will be automatically removed); otherwise your Kora installation will 'break.'' To fix this, you will need to manually edit the .env file in Kora's main directory, to change the offending text to something without spaces in the middle. Doing so will restore your installation to working order.
+    The GitLab text boxes cannot contain any spaces in between characters (spaces at the beginning or end will be automatically removed); otherwise your Kora installation will 'break.' To fix this, you will need to manually edit the .env file in Kora's main directory, to change the offending text to something without spaces in the middle. Doing so will restore your installation to working order.
 
 ### GitLab Instance Admin Integration
 
@@ -129,16 +129,16 @@ GitLab integration may also be achieved at the Admin level in any GitLab instanc
 
     (For an image of this box and those for the next step, please see Step 8 in the section above, "[Individual GitLab User Integration](#individual-gitlab-user-integration)")
 
-1. " Copy the GitLab "Application ID" from Step 7 into the Kora Configuration Page box for "GitLab Client ID"; copy "Secret" to "GitLab Client Secret."
+1. Copy the GitLab "Application ID" from Step 7 into the Kora Configuration Page box for "GitLab Client ID"; copy "Secret" to "GitLab Client Secret."
 
 10. Click "Update Configuration File" to save these settings.
 
 !!! warning
-    The GitLab text boxes cannot contain any spaces in between characters (spaces at the beginning or end will be automatically removed); otherwise your Kora installation will 'break.'' To fix this, you will need to manually edit the .env file in Kora's main directory, to change the offending text to something without spaces in the middle. Doing so will restore your installation to working order.
+    The GitLab text boxes cannot contain any spaces in between characters (spaces at the beginning or end will be automatically removed); otherwise your Kora installation will 'break.' To fix this, you will need to manually edit the .env file in Kora's main directory, to change the offending text to something without spaces in the middle. Doing so will restore your installation to working order.
 
 ### Removing GitLab Integration
 
 To remove GitLab integration, simply replace the URL in the "GitLab Client" box with a single word or random character string (without spaces). This will remove the "Login with GitLab" button on the login page. If you wish to also remove the ID and Secret, you can also replace these with a single word or random character string (again, without spaces).
 
 !!! warning
-    The GitLab text boxes cannot contain any spaces in between characters (spaces at the beginning or end will be automatically removed); otherwise your Kora installation will 'break.'' To fix this, you will need to manually edit the .env file in Kora's main directory, to change the offending text to something without spaces in the middle. Doing so will restore your installation to working order.
+    The GitLab text boxes cannot contain any spaces in between characters (spaces at the beginning or end will be automatically removed); otherwise your Kora installation will 'break.' To fix this, you will need to manually edit the .env file in Kora's main directory, to change the offending text to something without spaces in the middle. Doing so will restore your installation to working order.

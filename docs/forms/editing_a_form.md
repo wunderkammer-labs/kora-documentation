@@ -35,9 +35,9 @@ If you wish to delete a form follow the step-by-step instructions below:
 
 2. Scroll and [choose the form](../forms/navigating_to_a_form.md) you would like to edit, then click the button: **Edit Form Info**.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../forms-img/editing_a_form_2_annotated.png" width="100%" title="Open your Current Project">
+    <img style="display:block;margin:auto;max-width:100%" src="../forms-img/editing_a_form_2_annotated.png" width="100%" alt="Project page, with the Edit Form Info button on the form's block boxed.">
 
-3. This will bring you to the *Edit Form* page. Scroll to the bottom of this page until you see the **red trashcan** button (located below the blue *Update Form* button). Click the **trashcan** button.
+3. This will bring you to the *Edit Form* page. Scroll to the bottom of this page until you see the **red trashcan** button (located below the green *Update Form* button). Click the **trashcan** button.
 
     <img style="display:block;margin:auto;max-width:100%" src="../forms-img/editing_a_form_6_annotated.png" width="100%" title="Click the Trash Can">
 

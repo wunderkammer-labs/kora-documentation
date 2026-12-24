@@ -13,7 +13,7 @@ Follow the steps below to import a record(s) into a single form:
 
 3. On the *Import Records* page, under the *Upload Record Files* tab, you can either drag and drop or browse your computer for the XML/JSON/CSV file you would like to import in first (top) box. If you have files in a zipped format that correlate to the XML/JSON/CSV file  first (top) box, you can either drag and drop or select the zipped files in the second (bottom) box.
 
-		<img style="display:block;margin:auto;max-width:100%" src="../records-img/importing_a_record_3_annotated.png" title="Select Import Records">
+		<img style="display:block;margin:auto;max-width:100%" src="../records-img/importing_a_record_3_annotated.png" alt="Import Records page, with the box for the XML, JSON or CSV file and the box for the zipped file both boxed.">
 
 4. After you finish selecting your record file, click the **Upload Record Import File** button at the bottom of the page.
 
@@ -35,11 +35,11 @@ Follow the steps below to import a record(s) into a single form:
 
 8. On this page you can view how many records were successfully imported and have the option to view the imported records by clicking on the *View Imported Records* button.
 
-		<img style="display:block;margin:auto;max-width:80%" src="../records-img/importing_a_record_8_annotated.png" title="Field Matching">
+		<img style="display:block;margin:auto;max-width:80%" src="../records-img/importing_a_record_8_annotated.png" alt="Import Records Complete page, with the View Imported Records button boxed.">
 
 ##Failed Record Import
 
-There are several reasons a record import will fail. If a required field was not assoicated with an uploaded field (matched), you will be informed how many records out of the total were successfuly imported on the *Import Records Complete* page (example: 0 of 1 Records Successfully Imported).
+There are several reasons a record import will fail. If a required field was not associated with an uploaded field (matched), you will be informed how many records out of the total were successfully imported on the *Import Records Complete* page (example: 0 of 1 Records Successfully Imported).
 
 Your record(s) will not import if you associate different field types.
 

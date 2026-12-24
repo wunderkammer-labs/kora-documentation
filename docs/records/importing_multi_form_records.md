@@ -20,11 +20,11 @@ Alternatively, you may select **Import MF Record Setup** from the project homepa
 ## Preparing the Data
 Before you begin importing multiple records into multiple forms, you will have to prepare your data in a way that Kora will be able to understand. In order to make this process easier take the following into consideration for your data:
 
-* **Each form should have its own file containg records**. For example, Form 1 will get a file containing all records for Form 1, while Form 2 will import a file containing all records for Form 2.
+* **Each form should have its own file containing records**. For example, Form 1 will get a file containing all records for Form 1, while Form 2 will import a file containing all records for Form 2.
 
 * **Every single field column and datatype within an imported file should conform to the Kora datatype standard**. These fields and data types can be found in the *file formats* section below. The names of the field types in the example files below will be replaced with the names of your field. For example, if you have a text field named "field 1", then "text field":"Your text value" will be changed to "field 1":"Your text value".
 
-* **Make sure that your associator Fileds are labled correclty**. See the next section for details.
+* **Make sure that your associator Fields are labeled correctly**. See the next section for details.
 
 * **Multi-field field types have to be imported as XML or JSON (not CSV)**. A multi-field field, [such as a combo list field](../forms/understanding_field_types.md), contains other fields within it. There is no way to format this using CSV, and records containing such a field must be formatted using XML or JSON.
 
@@ -34,8 +34,8 @@ Before you begin importing multiple records into multiple forms, you will have t
 
     <img style="display:block;margin:auto;max-width:100%" src="../records-img/importing_multi_form_records_5_annotated.png" title="Calling a file JSON example">
 
-### Associatiors
-Associators are a useful field type that allow you to create associations between records. Correctly formatting Associator field columns will allow you to create associations with other imported records and records currently in Kora. To make sure that all of your records are associated correclty, consider the following:
+### Associators
+Associators are a useful field type that allow you to create associations between records. Correctly formatting Associator field columns will allow you to create associations with other imported records and records currently in Kora. To make sure that all of your records are associated correctly, consider the following:
     * The *"Associator"* field column will contain the name of the associator field for this record. Providing Kora IDs or "kidConnection" identifiers will create associations with those records in this associator field.
     * The *"reverseAssociations"* field column will allow you to create associations in other records that point towards this record. Other record's associators will therefore point towards this record. You will need the name of the associator field as well as the KID of the records that you want to to point to that record.
     * The *"kidConnection"* field column allows you to create a temporary identifier for an imported record. This is necessary since an imported record does not yet have a KID. This will allow associators to point towards an imported record by putting its "kidConnection" identifier in either the "Associator" or "reverseAssociations" field column.
@@ -46,7 +46,7 @@ Associators are a useful field type that allow you to create associations betwee
 The files in this section provide the data structure that your imported records will have to conform to. Data not structured as in the files below will be unreadable to Kora. There are three formats that you are able to upload files: 1) .csv, 2) .json, and 3) .xml. Below you can view and download example files for each file type.
 
 #### CSV Format
-This file format uses *Comma Separated Values* to describe the fields you are attempting to import. CSVs are commonlly created in Microsoft Excel. You can go to the bottom of this section to download an example CSV file or use the following steps to start a new CSV file:
+This file format uses *Comma Separated Values* to describe the fields you are attempting to import. CSVs are commonly created in Microsoft Excel. You can go to the bottom of this section to download an example CSV file or use the following steps to start a new CSV file:
 
 1. In Excel go to the File menu and click Save As
 
@@ -60,11 +60,11 @@ This file format uses *Comma Separated Values* to describe the fields you are at
 
 6. Then you'll see the following prompt: "Some features in your workbook might be lost if you save it as CSV UTF-8 (Comma delimited) (.csv). Some features in your workbook might be lost if you save it as CSV UTF-8 (Comma delimited) (.csv)”. Click **Yes**.
 
-7. Close the spread sheet.This file can now be used to create additional csv files and to add your records in.
+7. Close the spreadsheet. This file can now be used to create additional csv files and to add your records in.
 
 *Note*: Do not edit csv files in Microsoft Excel and do a regular save. This could potentially add extra Microsoft stuff into your file. Instead it is recommended to edit csv files only in a text editor such as Atom or Notepad++.
 
-*Note*: It is also reccomended that you open every single csv file in a text editor and do a general check. Especially check for: blank rows at the end of each document and the continued presence of special characters/diacritics ([make sure the file is UTF-8 encoded](https://softwareengineering.stackexchange.com/questions/187169/how-to-detect-the-encoding-of-a-file#187174)).
+*Note*: It is also recommended that you open every single csv file in a text editor and do a general check. Especially check for: blank rows at the end of each document and the continued presence of special characters/diacritics ([make sure the file is UTF-8 encoded](https://softwareengineering.stackexchange.com/questions/187169/how-to-detect-the-encoding-of-a-file#187174)).
 
 An example of the CSV format is embedded below. Follow the **import_example_csv.csv** link to github.com in order to download this file.
 
@@ -96,11 +96,11 @@ Once you have your records formatted correctly, navigate to the *Import Multi Fo
 
     <img style="display:block;margin:auto;max-width:100%" src="../records-img/importing_multi_form_records_8_annotated.png" title="Select Forms">
 
-3. If you have images or other types of files that you want put into records, they must be compressed into a zip file. Drag and drop that zipped files into the second box, or select the zipped file by clicking **Or Select the Zipped File Here** in the box. Files in the zip file can then be refered to in the imported record files.
+3. If you have images or other types of files that you want put into records, they must be compressed into a zip file. Drag and drop that zipped files into the second box, or select the zipped file by clicking **Or Select the Zipped File Here** in the box. Files in the zip file can then be referred to in the imported record files.
 
     <img style="display:block;margin:auto;max-width:100%" src="../records-img/importing_multi_form_records_9_annotated.png" title="Use Zipped Files">
 
-4. Once you have everything ready, press the **Upload Record Import Files**
+4. Once you have everything ready, press the **Upload Record Import Files** button.
 
     <img style="display:block;margin:auto;max-width:100%" src="../records-img/importing_multi_form_records_10_annotated.png" title="Upload Record Imports">
 
@@ -124,12 +124,12 @@ Once you have your records formatted correctly, navigate to the *Import Multi Fo
 
 2. When the import is complete, you will be automatically brought to the *Import Records Complete* page.
 
-<img style="display:block;margin:auto;max-width:80%" src="../records-img/importing_a_record_8_annotated.png" title="Import Records Complete">
+    <img style="display:block;margin:auto;max-width:100%" src="../records-img/importing_multi_form_records_15_annotated.png" title="Import Records Complete">
 
 #### Failed Record Import
-There are several reasons a record import will fail. If any of your records fail to import then a page will appear giving you a summary of the imported records. This page will tell you how many records were successfuly imported and give you a few options.
+There are several reasons a record import will fail. If any of your records fail to import then a page will appear giving you a summary of the imported records. This page will tell you how many records were successfully imported and give you a few options.
 
-* **Download Failed Records (JSON)**: You may download the records that failed to import. This will download as a JSON. Downloading this along with the failed record repots will help to identify the problem(s) with the import.
+* **Download Failed Records (JSON)**: You may download the records that failed to import. This will download as a JSON. Downloading this along with the failed record reports will help to identify the problem(s) with the import.
 
 * **Download Failed Records Report**: This will download a report with error messages telling you why particular records failed to import. The **Failed Records Report** will state which fields are required. If you did not match your field types correctly, the *Failed Records Report* may give you an error: {"18":"Unable to determine error. This is usually caused by a structure issue in your CSV\/XML\/JSON, or an unexpected bug in kora."}. If this occurs, we recommend trying to import your record(s) again after checking how the fields should be matched.
 

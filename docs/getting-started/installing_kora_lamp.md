@@ -67,7 +67,7 @@ DigitalOcean has a number of thorough, well-written guides, including "[Initial 
 
 1. After this session is completed, your terminal will return to the server prompt and your window might look like the below image. The outlined portions highlight each of the commands used above.
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_1_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_1_annotated.png" alt="Terminal with the MariaDB commands for creating the kora database and user boxed. The password is covered up.">
 
 ## Import Kora Files
 
@@ -79,7 +79,7 @@ Kora's files are hosted as a repository (repo) on GitHub. This guide relies on t
 
     You can tell the directory your prompt is in by looking at the part to the left of the number symbol (aka pound sign, or hashtag). As you can see in the screenshot below, the code to the left of this symbol specifies the user (in the screenshot here, "root@sandbox") and then the prompt location ("/var/www").
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_2_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_2_annotated.png" alt="Server prompt reading root@sandbox:/var/www#.">
 
 1. Use `git` to clone the Kora repo to your server environment:
 
@@ -113,25 +113,25 @@ Kora is packaged with two configuration files that must be set up prior to insta
 
         sudo cp .env.example .env
 
-1. Use a Terminal text editor to edit the new ".env" file. Popular editors include `nano` and `vim`; this guide uses `vim`:
+1. Use a Terminal text editor to edit the new ".env" file. Popular editors include `nano` and `vim`; this guide uses `nano`:
 
         sudo nano .env
 
 1. This will load your terminal window with the .env file, which will look like the following screenshot:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_3_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_3_annotated.png" alt="The .env file open in nano, with the DB_PASSWORD line boxed.">
 
-    As long as you used the default values for setting up your MySQL database and username (which were suggested in the section above), then the only value you will need to edit in this file is `DB_USERNAME`. You'll change it to `{strong-password}`, which you used in the MySQL database setup. You can use your arrow keys to move the cursor to the correct spot in the file. (The relevant line is also highlighted in the above screenshot.)
+    As long as you used the default values for setting up your MySQL database and username (which were suggested in the section above), then the only value you will need to edit in this file is `DB_PASSWORD`. You'll change it to `{strong-password}`, which you used in the MySQL database setup. You can use your arrow keys to move the cursor to the correct spot in the file. (The relevant line is also highlighted in the above screenshot.)
 
 1. Now exit and save the file. For `nano`, you will exit by holding "ctrl" and hitting "x".
 
 1. The bottom of the displayed file will change to ask if you would like to save:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_4_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_4_annotated.png" alt="nano asking whether to save the changes, with Yes, No and Cancel choices.">
 
 1. Press "y" then "Enter" to agree to save. The bottom will again change, to ask after the file name:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_5_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_5_annotated.png" alt="nano asking for the file name to write, with kora/.env filled in.">
 
 1. Leave the defaulted name alone and simply hit "Enter".
 
@@ -159,7 +159,7 @@ Once Composer finishes its update procedure, your files should now be entirely p
 
     Once successful, your Terminal window will look similar to this, with the successful installation message (in green, with the password blocked out):
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_6_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_6_annotated.png" alt="Terminal after the installation finishes, with green messages about folder access and the admin password covered up.">
 
     !!! note
         If the installation fails and provides a message that says (in part) "Failed to connect to database! Check your database credentials or review the logs for more error information," this may be due to some common problems and there are a few things to check before trying to run the installation command again. First, check mysql (or mariadb) to confirm the name of the database (`SHOW databases;`) and user (`SELECT User FROM mysql.user;`) you created. Then re-open the .env file where you earlier put the database password  to double-check that the database and user names match the ones you just confirmed and that the password in this file matches the one you wrote down when you created it. If everything matches, the issue may be something else. You can check for any similar issues and potential solutions in [Kora's GitHub Issues](https://github.com/matrix-msu/kora/issues), or open your own Issue with a detailed description of the problem.
@@ -205,9 +205,9 @@ The green Success message for a Kora installation tells you to ensure that certa
 
     When successful, each of these will just re-display the command prompt without a message (as was the case with the `chmod` commands before). After you've run all three, your Terminal will look something like this:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_7_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_7_annotated.png" alt="Terminal after three chmod commands set the permissions for the Kora folders.">
 
-Once these persmissions have been set, your Kora installation is complete! However, there are a few more server settings that need to be adjusted before your Kora installation will be accessible via your URL.
+Once these permissions have been set, your Kora installation is complete! However, there are a few more server settings that need to be adjusted before your Kora installation will be accessible via your URL.
 
 ## Virtual Host Configuration (for a Domain or Subdomain URL Installation)
 
@@ -257,7 +257,7 @@ During your server setup, you likely created a virtual host configuration file (
 
     Note all the proper indenting for this code. When completed, your file will look similar to the following screenshot:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_8_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_8_annotated.png" alt="Virtual host file open in nano, with kora/public as the DocumentRoot.">
 
 1. Once these changes have been made, exit using "ctrl" + "x", then confirm the save by pressing "y" and then "Enter" to keep the defaulted file name.
 
@@ -283,7 +283,7 @@ First you must set up a symbolic link into the domain's (or subdomain's) corresp
 
         ln -s ../kora/public kora
 
-1 .After creating the link, you can check that it is set up properly by using `ls -l` to see the directory's contents. You should see a `kora -> ../kora/public` entry, which very likely has two blue text colors to indicate that 1) the link is symbolic, and 2) the target exists. In cases where the target does not exist and thus the link was created incorrectly, the text will likely display as red. Delete the incorrect link, check the relevant directory names, and then try making the link again with the corrected directories.
+1. After creating the link, you can check that it is set up properly by using `ls -l` to see the directory's contents. You should see a `kora -> ../kora/public` entry, which very likely has two blue text colors to indicate that 1) the link is symbolic, and 2) the target exists. In cases where the target does not exist and thus the link was created incorrectly, the text will likely display as red. Delete the incorrect link, check the relevant directory names, and then try making the link again with the corrected directories.
 
 ### 2. Alter Virtual Host File
 
@@ -339,7 +339,7 @@ The final required change for a subdirectory URL install is to the ".htaccess" f
 
     It is also highlighted in this screenshot (this is from a different installation, but the file will look the same):
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_9_annotated.png" title="">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_lamp_9_annotated.png" alt="The .htaccess file, with the RewriteBase lines boxed.">
 
 1. From the final line of this section of code, remove `#` and then change "/your_base_url" to "/kora". This tells the system that your Kora install's url will be https://example.org/kora (if your subdirectory is something different, change this line accordingly).
 

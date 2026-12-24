@@ -102,7 +102,7 @@ To return from nearly any part of cPanel to the Main interface (shown in the scr
 1. Next, you'll upload the Kora installation .zip file you downloaded earlier from [Kora's GitHub repo](https://github.com/matrix-msu/kora) page. Kora is intended to be installed *outside* of the main URL directory you noted in Step 2 of this section, to keep it secure and reduce any chances of interference with any other website content you have in your server environment; the easiest is to install it into the same directory alongside your main URL directory. If you have never changed the default directory that loads when opening File Manager, you should be viewing the correct location, which in this example case is named after the user ("geyerbri").
 
     !!! note
-        In the screenshots below, you may notice that the .zip file, and the initial kora directory, has a different name. Though these screenshots are from an old guide with different file names, the process is exactly the same.
+        In the screenshots below, you may notice that the .zip file, and the initial kora directory, has a different name. They also show the files being added inside "public_html". The screenshots are from an older version of this guide, so follow the file names and the location given in the text. The process is otherwise the same.
 
     While at this location, click on "Upload" in the menu at the top.
 
@@ -262,13 +262,13 @@ You will need to wait until your Kora installation is completed and properly con
 
 To set the "Write" and "Execute" permissions for the relevant directories:
 
-1. Begin by ensuring your current Terminal location is the root directory, represented by a "~" in the Terminal prompt to the left of the cursor. If your prompt does not have a "~" — it may instead still display "kora" — change your location relocate to the root. As before, use `cd`, but this time use `~`, which will go straight to the root location:
+1. Begin by ensuring your current Terminal location is the root directory, represented by a "~" in the Terminal prompt to the left of the cursor. If your prompt does not have a "~" — it may instead still display "kora" — change your location to the root. As before, use `cd`, but this time use `~`, which will go straight to the root location:
 
         cd ~
 
     When located correctly, your terminal prompt will look similar to the outlined line in this screenshot:
 
-    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_domains_32_annotated.png" title="Moving Up One Directory">
+    <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_domains_32_annotated.png" title="Terminal prompt showing ~, the root location, outlined">
 
 
 1. Run the following three commands, using the exact locations described in the successful installation message (reproduced here in case you are coming back to Terminal after learning that your installation requires these settings to work). These will set the "Write" (and "Execute") permissions for "Group" correctly. Hit "Enter" after each command (i.e. run each on its own).
@@ -408,7 +408,7 @@ If desired, your Kora installation can use GitLab's authentication system to man
 
     1. Return to your tab with cPanel Main. Find "Email Accounts" under the "Email" section.
 
-        <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_domains_43_annotated.png" title="cPane's Email Account">
+        <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_domains_43_annotated.png" title="cPanel's Email Accounts">
 
         To set up a Kora-specific email address, click on "Create".
 
@@ -429,9 +429,9 @@ If desired, your Kora installation can use GitLab's authentication system to man
 
         <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_domains_46_annotated.png" title="Complete the New Email Account Setup with Default Settings">
 
-    1. To confirm that your address is working properly, click on "Check Mail" next to your new address in the list.
+    1. To confirm that your address is working properly, click on "Check Email" next to your new address in the list.
 
-        <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_domains_47_annotated.png" title="Check Mail for the New Address">
+        <img style="display:block;margin:auto;max-width:100%" src="../getting-started-img/installing_kora_domains_47_annotated.png" title="Check Email for the New Address">
 
         Then click "Open" on the resulting page. As long as these pages load correctly, your server's email client is working correctly. If they do not — for instance, MSU's Domains of One's Own accounts currently are not working — you must contact the administrators of your server to rectify this.
 
